@@ -3,7 +3,8 @@
 
   <a href="https://readme-typing-svg.demolab.com/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;pause=1100&amp;color=16DDFF&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=AI+Agent+Developer;Building+SPIDY+AI;Full-Stack+%26+Data+Science" alt="AI Agent Developer · Building SPIDY AI · Full-stack and Data Science" /></a>
 
-  <a href="https://www.linkedin.com/in/shivdhiksh/"><img src="https://img.shields.io/badge/LinkedIn-07101D?style=for-the-badge&amp;logo=linkedin&amp;logoColor=16DDFF" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/shivdhiksh/"><img src="https://img.shields.io/badge/LinkedIn-07101D?style=for-the-badge&amp;logo=data:image/svg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMjIiIGhlaWdodD0iMjIiIHJ4PSIzIiBmaWxsPSIjMEE2NkMyIi8%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik02IDEwaDN2OUg2em0xLjUtNGExLjYgMS42IDAgMSAwIDAgMy4yIDEuNiAxLjYgMCAwIDAgMC0zLjJ6TTExIDEwaDN2MS4zYy43LTEgMS42LTEuNSAyLjgtMS41IDIuMiAwIDMuMiAxLjUgMy4yIDMuN1YxOWgtM3YtNWMwLTEuMS0uNS0xLjctMS40LTEuNy0xIDAtMS42LjctMS42IDEuOFYxOWgtM3oiLz48L3N2Zz4%3D&amp;logoWidth=18" alt="LinkedIn" /></a>
+  <a href="https://portfolio-fawn-six-24.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-07101D?style=for-the-badge&amp;logo=vercel&amp;logoColor=16DDFF" alt="Portfolio" /></a>
   <a href="mailto:koppu.shivadhikshith@gmail.com"><img src="https://img.shields.io/badge/Email-07101D?style=for-the-badge&amp;logo=gmail&amp;logoColor=FF416C" alt="Email" /></a>
 
   <img src="https://komarev.com/ghpvc/?username=shivdhiksh&amp;label=Profile+views&amp;color=1688b5&amp;style=flat-square" alt="Profile views" />
