@@ -121,13 +121,10 @@ Team hackathon project for AI interview coaching.<br>
 <!-- ACTIVITY:START -->
 | Date (UTC) | Public event | Repository |
 | --- | --- | --- |
-| 2026-12-27 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
-| 2026-12-27 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
 | 2026-12-28 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
+| 2026-12-27 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
+| 2026-12-27 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
 | 2026-12-26 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
-| 2026-12-22 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
-| 2026-12-13 | Push | [spidy-ai](https://github.com/shivdhiksh/spidy-ai) |
-| 2026-12-13 | Push | [spidy-ai](https://github.com/shivdhiksh/spidy-ai) |
 <!-- ACTIVITY:END -->
 
 **Recently updated featured projects**
@@ -140,9 +137,6 @@ Team hackathon project for AI interview coaching.<br>
 | [nexus-careeros](https://github.com/shivdhiksh/nexus-careeros) | TypeScript | 2026-12-04 |
 | [Gestura](https://github.com/shivdhiksh/Gestura) | Python | 2026-11-12 |
 | [sentinel-boot-tracker](https://github.com/shivdhiksh/sentinel-boot-tracker) | Python | 2026-10-12 |
-| [MEDSAFE-Mobile](https://github.com/shivdhiksh/MEDSAFE-Mobile) | Kotlin | 2026-10-02 |
-| [MEDSAFE](https://github.com/shivdhiksh/MEDSAFE) | Python | 2026-09-27 |
-| [Strands-Agent-Build-Beyond-Limits-2.0](https://github.com/shivdhiksh/Strands-Agent-Build-Beyond-Limits-2.0) | Python | 2026-06-22 |
 <!-- PROJECTS:END -->
 
 <sub>Live cards use hosted, cached GitHub data. Contribution animations and backup charts refresh daily via GitHub Actions.</sub>
