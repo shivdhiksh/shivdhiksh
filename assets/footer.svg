@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 112" width="1200" height="112">
+<rect x="1" y="1" width="1198" height="110" rx="14" fill="#07101d" stroke="#20536e"/>
+<path d="M25 20H270L300 46H410M790 46H900L930 20H1175M25 92H270L300 66H410M790 66H900L930 92H1175" fill="none" stroke="#16ddff" opacity=".65"/>
+<text x="600" y="51" font-family="Arial,sans-serif" font-weight="bold" font-size="24" text-anchor="middle" fill="#e7f6ff">BUILD. AUTOMATE. INNOVATE.</text>
+<text x="600" y="79" font-family="monospace" font-size="14" text-anchor="middle" fill="#ff6484">END OF TRANSMISSION <tspan fill="#16ddff">■<animate attributeName="opacity" values="1;0;1" dur="1.4s" repeatCount="indefinite"/></tspan></text>
+</svg>
