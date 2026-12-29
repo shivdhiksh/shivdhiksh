@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132">
+<rect x="1" y="1" width="1198" height="130" rx="14" fill="#07101d" stroke="#20536e"/>
+<g font-family="monospace" text-anchor="middle" font-size="19" fill="#d6f5ff">
+<g transform="translate(120 56)"><circle r="25" fill="#122741" stroke="#16ddff"/><path d="M-12-7H12V10H-12ZM-6 0h3m6 0h3M0-7v-7" fill="none" stroke="#16ddff" stroke-width="2"/><text y="53">AI AGENTS</text></g>
+<g transform="translate(360 56)"><circle r="25" fill="#122741" stroke="#16ddff"/><path d="M-17 0Q0-20 17 0Q0 20-17 0Z" fill="none" stroke="#16ddff" stroke-width="2"/><circle r="5" fill="#16ddff"/><text y="53">VISION</text></g>
+<g transform="translate(600 56)"><circle r="25" fill="#122741" stroke="#ff416c"/><path d="M-12 0H12M0-12V12" stroke="#ff416c" stroke-width="5"/><text y="53">HEALTH UTILITIES</text></g>
+<g transform="translate(840 56)"><circle r="25" fill="#122741" stroke="#16ddff"/><path d="M3-17L-10 2H0L-3 17 10-2H0Z" fill="#16ddff"/><text y="53">AUTOMATION</text></g>
+<g transform="translate(1080 56)"><circle r="25" fill="#122741" stroke="#16ddff"/><path d="M-9-8L-17 0-9 8M9-8L17 0 9 8M5-13L-5 13" fill="none" stroke="#16ddff" stroke-width="2"/><text y="53">WEB APPS</text></g></g>
+</svg>
