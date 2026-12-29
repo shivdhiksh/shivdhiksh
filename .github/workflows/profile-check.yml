@@ -1,0 +1,20 @@
+name: Validate profile
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - assets/**
+      - generated/**
+      - scripts/**
+      - .github/workflows/**
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/validate.py
