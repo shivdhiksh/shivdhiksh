@@ -14,7 +14,6 @@ USER = "shivdhiksh"
 PUBLIC_PROJECTS = {
     "spidy-ai", "medsafe", "medsafe-mobile", "sentinel-boot-tracker",
     "nexus-careeros", "portfolio", "gestura", "strands-agent-build-beyond-limits-2.0",
-    "meridian_shivadhikshith_yashwanth", "react_shiva-dhikshith", "youtube---clone", "amazon",
 }
 API = "https://api.github.com"
 BG, CYAN, BLUE, RED, WHITE = "#07101d", "#16ddff", "#2778ff", "#ff416c", "#d6f5ff"
@@ -182,9 +181,9 @@ def markdown_cell(s):
 def update_readme(repos, events):
     rows = ["| Date (UTC) | Public event | Repository |", "| --- | --- | --- |"]
     eligible = {r["full_name"] for r in repos}
-    for event in events:
+    for event in sorted(events, key=lambda e: e["created_at"], reverse=True):
         name = event["repo"]["name"]
-        if name not in eligible or not event.get("public") or len(rows) >= 9:
+        if name not in eligible or not event.get("public") or len(rows) >= 6:
             continue
         kind = re.sub(r"Event$", "", event["type"])
         label = re.sub(r"(?<!^)(?=[A-Z])", " ", kind)
@@ -192,7 +191,7 @@ def update_readme(repos, events):
     if len(rows) == 2:
         rows.append("| — | No recent eligible public events | — |")
     projects = ["| Project | Language | Last updated (UTC) |", "| --- | --- | --- |"]
-    for r in sorted(repos, key=lambda r: r["pushed_at"] or "", reverse=True)[:8]:
+    for r in sorted(repos, key=lambda r: r["pushed_at"] or "", reverse=True)[:5]:
         projects.append(f'| [{r["name"]}]({r["html_url"]}) | {markdown_cell(r["language"] or "—")} | {(r["pushed_at"] or "—")[:10]} |')
     path = ROOT / "README.md"
     data = path.read_text(encoding="utf-8")
