@@ -1,48 +1,36 @@
-[![Shiva Dhikshith — AI agents and desktop automation](./banner.svg)](https://portfolio-fawn-six-24.vercel.app/)
+# Shiva Dhikshith Koppu
 
-<p align="center">
-  <strong><a href="https://portfolio-fawn-six-24.vercel.app/">Portfolio ↗</a>　 /　 <a href="https://www.linkedin.com/in/shivdhiksh/">LinkedIn</a>　 /　 <a href="mailto:koppu.shivadhikshith@gmail.com">Email me</a></strong>
-</p>
+**Computer Science and Data Science student at KPRIT** · AI, computer vision, and desktop automation
 
-I’m **Shiva**, a Computer Science and Data Science student at **KPRIT**. I build tools that let me control my laptop with my voice, my hands, or a few words in a chat.
+[Portfolio](https://portfolio-fawn-six-24.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shivdhiksh/) · [Email](mailto:koppu.shivadhikshith@gmail.com)
 
-## 🕷️ [SPIDY](https://github.com/shivdhiksh/spidy-ai) · My desktop AI assistant
+I build software that helps people control their computers through speech and gestures. My current focus is connecting locally hosted language models to desktop applications and browsers.
 
-What would it take to give a local language model a pair of eyes and a keyboard?
+## Selected projects
 
-SPIDY takes voice commands, uses computer vision to understand what’s on screen, and can open apps, manage files, and control a browser. I use Ollama to run the model locally and Playwright for browser actions.
+### [SPIDY](https://github.com/shivdhiksh/spidy-ai) · Desktop AI assistant
 
-**Under the hood**　`Python`　`Ollama`　`OpenCV`　`Playwright`　`ChromaDB`
+SPIDY responds to voice commands, interprets on-screen content, and performs tasks such as opening applications, managing files, and navigating websites. I use Ollama to run the language model locally and Playwright to automate browser interactions.
 
-[Explore SPIDY →](https://github.com/shivdhiksh/spidy-ai)
+### [Gestura](https://github.com/shivdhiksh/Gestura) · Computer vision
 
-## Other builds
+Gestura translates hand gestures into laptop controls in real time. The project explores how people can interact with a computer without reaching for a keyboard or mouse.
 
-| Project | What it does |
-| :--- | :--- |
-| [**Gestura**](https://github.com/shivdhiksh/Gestura) | Turns hand gestures into laptop controls in real time. |
-| [**Sentinel Boot Tracker**](https://github.com/shivdhiksh/sentinel-boot-tracker) | Sends a Telegram alert when a Windows laptop starts up or shuts down. |
-| **MEDSAFE** · [Windows](https://github.com/shivdhiksh/MEDSAFE) / [Android](https://github.com/shivdhiksh/MEDSAFE-Mobile) | Keeps track of medicine expiry dates. |
-| [**Nexus CareerOS**](https://github.com/shivdhiksh/nexus-careeros) | Adapts a student’s learning plan as their skills, goals, and available time change. Built for PromptWars at ACE Engineering College. |
-| [**Strands AI Agent**](https://github.com/shivdhiksh/Strands-Agent-Build-Beyond-Limits-2.0) | Explores how a Python agent can carry out multi-step tasks. |
+### [Nexus CareerOS](https://github.com/shivdhiksh/nexus-careeros) · Career planning
 
-<details>
-<summary><strong>Open my toolbox</strong></summary>
+I built Nexus CareerOS for the PromptWars hackathon at ACE Engineering College. It helps students choose a career path and adjusts their learning plans as their skills, goals, and available time change.
 
-- **Languages** · Python, Java, JavaScript
-- **Machine learning & vision** · PyTorch, TensorFlow, OpenCV
-- **Web & data** · React, Node.js, Express, MongoDB, SQLite
-- **Development & deployment** · Git, VS Code, Vercel, Railway
+## Other work
 
-</details>
+- **MEDSAFE** tracks medicine expiry dates on [Windows](https://github.com/shivdhiksh/MEDSAFE) and [Android](https://github.com/shivdhiksh/MEDSAFE-Mobile).
+- **[Sentinel Boot Tracker](https://github.com/shivdhiksh/sentinel-boot-tracker)** sends Telegram notifications when a Windows laptop starts up or shuts down.
+- **[Strands AI Agent](https://github.com/shivdhiksh/Strands-Agent-Build-Beyond-Limits-2.0)** explores how Python agents can carry out multi-step tasks.
 
-<details>
-<summary><strong>GitHub activity</strong></summary>
+## Technical skills
 
-![Shiva’s contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=shivdhiksh&bg_color=040912&color=63ebff&line=27dff7&point=ff3759&hide_border=true)
-
-</details>
-
----
-
-**What’s one task you wish your laptop could do for you?** [Tell me about it →](mailto:koppu.shivadhikshith@gmail.com?subject=Desktop%20automation%20idea)
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, Java, JavaScript |
+| Machine learning and vision | PyTorch, TensorFlow, OpenCV |
+| AI applications and automation | Ollama, ChromaDB, Playwright |
+| Web and databases | React, Node.js, Express, MongoDB, SQLite |
