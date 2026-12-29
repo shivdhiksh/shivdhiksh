@@ -206,13 +206,30 @@ Interested in AI agent engineering, full-stack software, computer vision, data a
 ### Public activity feed
 
 <!-- ACTIVITY:START -->
-The first daily GitHub Actions refresh will populate recent public activity here.
+| Date (UTC) | Public event | Repository |
+| --- | --- | --- |
+| 2026-12-27 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
+| 2026-12-27 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
+| 2026-12-28 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
+| 2026-12-26 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
+| 2026-12-22 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
+| 2026-12-13 | Push | [spidy-ai](https://github.com/shivdhiksh/spidy-ai) |
+| 2026-12-13 | Push | [spidy-ai](https://github.com/shivdhiksh/spidy-ai) |
 <!-- ACTIVITY:END -->
 
 ### Recently updated projects
 
 <!-- PROJECTS:START -->
-The first daily refresh will populate this list from public repositories.
+| Project | Language | Last updated (UTC) |
+| --- | --- | --- |
+| [portfolio](https://github.com/shivdhiksh/portfolio) | TypeScript | 2026-12-29 |
+| [spidy-ai](https://github.com/shivdhiksh/spidy-ai) | Python | 2026-12-13 |
+| [nexus-careeros](https://github.com/shivdhiksh/nexus-careeros) | TypeScript | 2026-12-04 |
+| [Gestura](https://github.com/shivdhiksh/Gestura) | Python | 2026-11-12 |
+| [sentinel-boot-tracker](https://github.com/shivdhiksh/sentinel-boot-tracker) | Python | 2026-10-12 |
+| [MEDSAFE-Mobile](https://github.com/shivdhiksh/MEDSAFE-Mobile) | Kotlin | 2026-10-02 |
+| [MEDSAFE](https://github.com/shivdhiksh/MEDSAFE) | Python | 2026-09-27 |
+| [Strands-Agent-Build-Beyond-Limits-2.0](https://github.com/shivdhiksh/Strands-Agent-Build-Beyond-Limits-2.0) | Python | 2026-06-22 |
 <!-- PROJECTS:END -->
 
 ### Contribution matrix
