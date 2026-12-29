@@ -1,144 +1,48 @@
-<div align="center">
+[![Shiva Dhikshith — AI agents and desktop automation](./banner.svg)](https://portfolio-fawn-six-24.vercel.app/)
 
-# 👋 Hey, I'm **Shiva Dhikshith**
-
-### Data Science Student • AI/ML Engineer • Software Developer
-
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Data+Science+%7C+AI+%7C+Machine+Learning;Python+Developer;Building+%7C+Learning+%7C+Experimenting;Welcome+to+my+GitHub!" />
+<p align="center">
+  <strong><a href="https://portfolio-fawn-six-24.vercel.app/">Portfolio ↗</a>　 /　 <a href="https://www.linkedin.com/in/shivdhiksh/">LinkedIn</a>　 /　 <a href="mailto:koppu.shivadhikshith@gmail.com">Email me</a></strong>
 </p>
 
-</div>
+I’m **Shiva**, a Computer Science and Data Science student at **KPRIT**. I build tools that let me control my laptop with my voice, my hands, or a few words in a chat.
+
+## 🕷️ [SPIDY](https://github.com/shivdhiksh/spidy-ai) · My desktop AI assistant
+
+What would it take to give a local language model a pair of eyes and a keyboard?
+
+SPIDY takes voice commands, uses computer vision to understand what’s on screen, and can open apps, manage files, and control a browser. I use Ollama to run the model locally and Playwright for browser actions.
+
+**Under the hood**　`Python`　`Ollama`　`OpenCV`　`Playwright`　`ChromaDB`
+
+[Explore SPIDY →](https://github.com/shivdhiksh/spidy-ai)
+
+## Other builds
+
+| Project | What it does |
+| :--- | :--- |
+| [**Gestura**](https://github.com/shivdhiksh/Gestura) | Turns hand gestures into laptop controls in real time. |
+| [**Sentinel Boot Tracker**](https://github.com/shivdhiksh/sentinel-boot-tracker) | Sends a Telegram alert when a Windows laptop starts up or shuts down. |
+| **MEDSAFE** · [Windows](https://github.com/shivdhiksh/MEDSAFE) / [Android](https://github.com/shivdhiksh/MEDSAFE-Mobile) | Keeps track of medicine expiry dates. |
+| [**Nexus CareerOS**](https://github.com/shivdhiksh/nexus-careeros) | Adapts a student’s learning plan as their skills, goals, and available time change. Built for PromptWars at ACE Engineering College. |
+| [**Strands AI Agent**](https://github.com/shivdhiksh/Strands-Agent-Build-Beyond-Limits-2.0) | Explores how a Python agent can carry out multi-step tasks. |
+
+<details>
+<summary><strong>Open my toolbox</strong></summary>
+
+- **Languages** · Python, Java, JavaScript
+- **Machine learning & vision** · PyTorch, TensorFlow, OpenCV
+- **Web & data** · React, Node.js, Express, MongoDB, SQLite
+- **Development & deployment** · Git, VS Code, Vercel, Railway
+
+</details>
+
+<details>
+<summary><strong>GitHub activity</strong></summary>
+
+![Shiva’s contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=shivdhiksh&bg_color=040912&color=63ebff&line=27dff7&point=ff3759&hide_border=true)
+
+</details>
+
 ---
 
-## 👨‍💻 About Me
-
-I'm a **Data Science student at KPRIT**
-
-- 🎓 Studying **Computer Science / Data Science**
-- 🧠 Interested in **Artificial Intelligence | Machine Learning | Data Analyst | Data Science | Web Development**
-- 🐍 Building projects with **Python | LLM | Machine Learning**
-- 📊 Exploring **Data Science, NLP, Computer Vision & Analytics**
-- 💻 Interested in **Software Development & Automation**
-- 🚀 Always learning, experimenting, and building new things
-
-> *"Learn. Build. Break. Fix. Repeat."*
----
-
-## 🛠️ Tech Stack
-
-### 💻 Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,html,css" />
-</p>
-
-### 🧠 AI & Machine Learning
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
-</p>
-
-### 📊 Data Science
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python" />
-</p>
-
-### 🌐 Web Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb" />
-</p>
-
-### 🔧 Tools & Platforms
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,railway" />
-</p>
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🤖 [Strands AI Agent](https://strands-agent-build-beyond-limits-20-production.up.railway.app/)
-
-An AI-powered agent project focused on intelligent task execution and agent-based workflows.
-
-**Tech:** Python • AI Agents • LLMs
-
-</td>
-
-<td width="50%">
-
-### 🕷️ [SPIDY — Personal AI Desktop Agent](https://github.com/shivdhiksh/spidy-ai)
-
-An intelligent desktop AI assistant designed to interact with the computer, understand voice commands, manage files, control applications, use vision, and automate tasks.
-
-**Tech:** Python • LLMs • Computer Vision • RAG • Playwright • ChromaDB
-
-</td>
-</tr>
-</table>    
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=shivdhiksh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivdhiksh&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=shivdhiksh&theme=tokyonight&hide_border=true" />
-
-</div>
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/shivdhiksh" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="www.linkedin.com/in/shivdhiksh" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:koppu.shivadhikshith@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</div>
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=shivdhiksh&style=for-the-badge&color=blueviolet" />
-
-</div>
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shivdhiksh&theme=tokyo-night&hide_border=true" />
-
-</div>
-<br>
-
-<div align="center">
-
-### 💙 Thanks for visiting!
-
-**Building • Learning • Experimenting**
-
-</div>
+**What’s one task you wish your laptop could do for you?** [Tell me about it →](mailto:koppu.shivadhikshith@gmail.com?subject=Desktop%20automation%20idea)

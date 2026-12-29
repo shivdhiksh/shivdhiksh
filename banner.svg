@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="366" viewBox="0 0 1080 366" role="img" aria-label="Shiva Dhikshith — AI and desktop automation">
+<defs>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#123145" opacity=".45"/><circle r="1.4" fill="#1c5363"/></pattern>
+ <radialGradient id="halo"><stop stop-color="#005669"/><stop offset="1" stop-color="#030913" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ice"><stop stop-color="#f7ffff"/><stop offset=".48" stop-color="#a1f6ff"/><stop offset="1" stop-color="#14defc"/></linearGradient>
+ <linearGradient id="ruby" x2=".4" y2="1"><stop stop-color="#ff9da8"/><stop offset=".5" stop-color="#ff3156"/><stop offset="1" stop-color="#9e002c"/></linearGradient>
+ <g id="legs" fill="url(#ice)">
+ <path d="M-8 -13L-42 -53 -33 -84 -51 -60 -54 -50 -20 -5Z"/>
+ <path d="M-14 -5L-66 -35 -90 -14 -67 -25 -22 5Z"/>
+ <path d="M-16 3L-72 6 -92 42 -65 16 -13 12Z"/>
+ <path d="M-12 12L-54 41 -42 86 -43 45 -5 20Z"/>
+ </g>
+ <path id="trace" d="M1040 75H990L938 127H896M1080 279H995L945 229H898M500 74H625L687 136H725M586 290H652L710 232H750"/>
+</defs>
+<style>
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes signal{to{stroke-dashoffset:-260}}
+@keyframes pulse{50%{opacity:.45}}
+@media (prefers-reduced-motion:no-preference){
+.outer{animation:orbit 42s linear infinite}
+.inner{animation:orbit 22s linear infinite reverse}
+.data{animation:signal 3s linear infinite}
+.light{animation:pulse 2.4s ease-in-out infinite}}
+</style>
+<rect width="1080" height="366" fill="#040912"/>
+<rect width="1080" height="366" fill="url(#grid)"/>
+<circle cx="830" cy="183" r="300" fill="url(#halo)"/>
+<g fill="none"><use href="#trace" stroke="#115065"/><use href="#trace" class="data" stroke="#51eaff" stroke-width="2" stroke-dasharray="16 244"/></g>
+<g transform="translate(830 183)" fill="none" stroke="#37e6fc">
+ <circle r="156" stroke-dasharray="1 7" stroke-width="9" opacity=".58"/>
+ <circle r="143" stroke="#226b7c"/>
+ <circle class="outer" r="143" stroke-width="3" stroke-dasharray="91 170 5 13 5 13 5 148"/>
+ <circle class="inner" r="125" stroke="#ff3759" stroke-width="3" stroke-dasharray="36 111 12 233.7"/>
+ <circle r="114" stroke-dasharray="2 5" opacity=".6"/>
+ <g stroke="none">
+ <use href="#legs"/><use href="#legs" transform="scale(-1 1)"/>
+ <path fill="url(#ruby)" d="M0 -34L15 -23 11 -10 23 9 18 34 0 63 -18 34 -23 9 -11 -10 -15 -23Z"/>
+ <path fill="#45071e" d="M0 -8L15 12 0 47 -15 12Z"/>
+ <path fill="#ff4767" d="M0 -8V47L15 12Z"/>
+ <path fill="white" d="M-11 -24L-2 -18V-15L-9 -18ZM11 -24L2 -18V-15L9 -18Z"/>
+ </g>
+</g>
+<g font-family="monospace" font-size="18" letter-spacing="3" fill="#63ebff">
+ <circle class="light" cx="59" cy="55" r="6" fill="#ff385b"/>
+ <text x="80" y="61">SHIVDHIKSH / DEV LOG</text>
+ <text x="53" y="318" fill="#b9cddd">AI AGENTS + DESKTOP AUTOMATION</text>
+</g>
+<g font-family="Arial, sans-serif" font-weight="900" transform="translate(48 0) skewX(-7)">
+ <text x="14" y="165" font-size="112" fill="#f4fbff" letter-spacing="-4">SHIVA<tspan fill="#ff3759">.</tspan></text>
+ <text x="26" y="257" font-size="92" fill="url(#ice)" textLength="553" lengthAdjust="spacingAndGlyphs">DHIKSHITH</text>
+</g>
+<path d="M0 3H218L202 9H0ZM1080 363H862L878 357H1080Z" fill="#27dff7"/>
+</svg>
