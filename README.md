@@ -1,10 +1,8 @@
 <div align="center">
-  <a href="https://portfolio-fawn-six-24.vercel.app/"><img src="assets/header.svg" width="680" alt="Shiva Dhikshith Koppu — AI and full-stack developer" /></a>
+  <img src="assets/header.svg" width="680" alt="Shiva Dhikshith Koppu — AI and full-stack developer" />
 
   <a href="https://readme-typing-svg.demolab.com/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;pause=1100&amp;color=16DDFF&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=AI+Agent+Developer;Building+SPIDY+AI;Full-Stack+%26+Data+Science" alt="AI Agent Developer · Building SPIDY AI · Full-stack and Data Science" /></a>
 
-  <a href="https://portfolio-fawn-six-24.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-07101D?style=for-the-badge&amp;logo=vercel&amp;logoColor=16DDFF" alt="Portfolio" /></a>
-  <a href="https://portfolio-fawn-six-24.vercel.app/resume"><img src="https://img.shields.io/badge/Resume-07101D?style=for-the-badge&amp;logo=readme&amp;logoColor=16DDFF" alt="Resume" /></a>
   <a href="https://www.linkedin.com/in/shivdhiksh/"><img src="https://img.shields.io/badge/LinkedIn-07101D?style=for-the-badge&amp;logo=linkedin&amp;logoColor=16DDFF" alt="LinkedIn" /></a>
   <a href="mailto:koppu.shivadhikshith@gmail.com"><img src="https://img.shields.io/badge/Email-07101D?style=for-the-badge&amp;logo=gmail&amp;logoColor=FF416C" alt="Email" /></a>
 
@@ -88,7 +86,7 @@ Team hackathon project for AI interview coaching.<br>
 </table>
 
 <div align="center">
-  <a href="https://portfolio-fawn-six-24.vercel.app/">Explore my portfolio ↗</a> · <a href="https://github.com/shivdhiksh?tab=repositories">All repositories ↗</a>
+  <a href="https://github.com/shivdhiksh?tab=repositories">All repositories ↗</a>
 </div>
 
 ## 📊 GitHub stats
@@ -152,10 +150,9 @@ Team hackathon project for AI interview coaching.<br>
 - Build Beyond Limits 2.0 · Strands Agents / ValMentor
 - Thoughtworks Buildathon · React & Node.js
 
-[Full résumé](https://portfolio-fawn-six-24.vercel.app/resume)
 
 </details>
 
 <div align="center">
-  <a href="https://portfolio-fawn-six-24.vercel.app/"><img src="assets/footer.svg" width="680" alt="Build. Automate. Innovate." /></a>
+  <img src="assets/footer.svg" width="680" alt="Build. Automate. Innovate." />
 </div>
