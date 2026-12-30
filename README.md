@@ -120,10 +120,10 @@ Team hackathon project for AI interview coaching.<br>
 <!-- ACTIVITY:START -->
 | Date (UTC) | Public event | Repository |
 | --- | --- | --- |
+| 2026-12-29 | Push | [spidy-ai](https://github.com/shivdhiksh/spidy-ai) |
 | 2026-12-28 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
-| 2026-12-27 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
-| 2026-12-27 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
-| 2026-12-26 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
+| 2026-12-28 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
+| 2026-12-28 | Push | [portfolio](https://github.com/shivdhiksh/portfolio) |
 <!-- ACTIVITY:END -->
 
 **Recently updated featured projects**
@@ -131,8 +131,8 @@ Team hackathon project for AI interview coaching.<br>
 <!-- PROJECTS:START -->
 | Project | Language | Last updated (UTC) |
 | --- | --- | --- |
+| [spidy-ai](https://github.com/shivdhiksh/spidy-ai) | Python | 2026-12-29 |
 | [portfolio](https://github.com/shivdhiksh/portfolio) | TypeScript | 2026-12-29 |
-| [spidy-ai](https://github.com/shivdhiksh/spidy-ai) | Python | 2026-12-13 |
 | [nexus-careeros](https://github.com/shivdhiksh/nexus-careeros) | TypeScript | 2026-12-04 |
 | [Gestura](https://github.com/shivdhiksh/Gestura) | Python | 2026-11-12 |
 | [sentinel-boot-tracker](https://github.com/shivdhiksh/sentinel-boot-tracker) | Python | 2026-10-12 |
